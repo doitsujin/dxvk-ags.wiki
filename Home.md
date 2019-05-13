@@ -1,1 +1,1 @@
-Welcome to the dxvk-ags wiki!
+Refer to the [README](https://github.com/doitsujin/dxvk-ags/blob/master/README.md) for information on this project.
